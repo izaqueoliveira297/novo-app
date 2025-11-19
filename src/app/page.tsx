@@ -136,7 +136,7 @@ export default function Home() {
                 icon: <Zap className="w-8 h-8" />,
                 title: "+500 Vídeos Exclusivos",
                 description: "Episódios completos, cenas deletadas, making of e muito mais!",
-                value: "R$ 497,00"
+                value: "R$ 539,00"
               },
               {
                 icon: <TrendingUp className="w-8 h-8" />,
@@ -179,9 +179,9 @@ export default function Home() {
 
           <div className="mt-12 bg-gradient-to-r from-red-600 to-orange-600 p-8 rounded-3xl text-center">
             <div className="text-2xl sm:text-3xl font-bold mb-2">VALOR TOTAL DO PACK:</div>
-            <div className="text-4xl sm:text-6xl font-black line-through text-gray-300 mb-2">R$ 1.338,00</div>
+            <div className="text-4xl sm:text-6xl font-black line-through text-gray-300 mb-2">R$ 539,00</div>
             <div className="text-3xl sm:text-5xl font-black text-yellow-300 mb-4">
-              HOJE APENAS: R$ 19,99
+              HOJE APENAS: R$ 14,27
             </div>
             
             {/* OFERTA EXPIRA EM - LOGO ABAIXO DO PREÇO */}
@@ -234,7 +234,7 @@ export default function Home() {
               {
                 name: "Rafael P.",
                 rating: 5,
-                text: "Melhor investimento que fiz esse ano! Por R$19,99 você tem conteúdo pra vida toda. Já indiquei pra galera toda e todo mundo amou!",
+                text: "Melhor investimento que fiz esse ano! Por R$14,27 você tem conteúdo pra vida toda. Já indiquei pra galera toda e todo mundo amou!",
                 verified: true
               }
             ].map((review, index) => (
@@ -308,15 +308,15 @@ export default function Home() {
             </div>
             
             <div className="mb-6">
-              <div className="text-3xl sm:text-4xl font-black line-through text-gray-300 mb-2">R$ 1.338,00</div>
-              <div className="text-5xl sm:text-7xl font-black text-yellow-300 mb-2">R$ 19,99</div>
+              <div className="text-3xl sm:text-4xl font-black line-through text-gray-300 mb-2">R$ 539,00</div>
+              <div className="text-5xl sm:text-7xl font-black text-yellow-300 mb-2">R$ 14,27</div>
               <div className="text-xl sm:text-2xl font-bold text-green-300">
-                💳 12x de R$ 1,99 no cartão
+                💳 12x de R$ 1,19 no cartão
               </div>
             </div>
 
             <button 
-              onClick={() => window.open('https://pay.kiwify.com.br', '_blank')}
+              onClick={() => window.open('https://pay.cakto.com.br/34x9fnn_657307', '_blank')}
               className="group bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white px-12 sm:px-16 py-5 sm:py-6 rounded-2xl font-black text-xl sm:text-2xl shadow-2xl hover:shadow-green-500/50 transition-all duration-300 hover:scale-105 w-full sm:w-auto animate-pulse"
             >
               🔥 SIM! QUERO MEU PACK AGORA! 🔥
@@ -340,7 +340,7 @@ export default function Home() {
           </div>
 
           <div className="bg-yellow-400 text-black p-4 rounded-2xl font-bold text-base sm:text-lg">
-            ⚠️ ATENÇÃO: Apenas 47 vagas restantes! Depois disso, o preço volta para R$ 497,00!
+            ⚠️ ATENÇÃO: Apenas 47 vagas restantes! Depois disso, o preço volta para R$ 539,00!
           </div>
         </div>
       </section>
